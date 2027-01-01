@@ -94,7 +94,7 @@
     background: var(--black); color: var(--white);
     padding: 0.8rem 1.75rem; font-size: 0.9rem; font-weight: 500;
     text-decoration: none; letter-spacing: 0.01em;
-    transition: *background* 0.15s;
+    transition: background 0.15s;
   }
   .btn-primary:hover { background: var(--gray-900); }
   .btn-ghost {
@@ -176,7 +176,7 @@
   .pillars { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-top: 3rem; border-top: 1px solid var(--gray-200); border-left: 1px solid var(--gray-200); }
   .pillar {
     padding: 1.75rem 1.5rem; border-right: 1px solid var(--gray-200); border-bottom: 1px solid var(--gray-200);
-    background: var(--gray-100); transition: *background* 0.2s;
+    background: var(--gray-100); transition: background 0.2s;
     display: block; color: inherit; text-decoration: none;
   }
   .pillar:hover, .pillar:focus-visible { background: var(--white); }
@@ -237,7 +237,7 @@
     background: var(--gray-100);
     aspect-ratio: 4/3;
     display: flex; flex-direction: column; align-items: center; justify-content: center;
-    gap: 0.75rem; cursor: pointer; transition: *background* 0.15s;
+    gap: 0.75rem; cursor: pointer; transition: background 0.15s;
   }
   .gallery-item:hover { background: var(--gray-200); }
   .gallery-item.wide { grid-column: span 2; aspect-ratio: unset; min-height: 280px; }
@@ -336,7 +336,7 @@
     background: var(--black); padding: 2rem;
     text-decoration: none; color: inherit;
     display: flex; flex-direction: column; gap: 0.75rem;
-    transition: *background* 0.15s; border: none;
+    transition: background 0.15s; border: none;
   }
   .resource-card:hover { background: #1c1c1a; }
   .rc-tag { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--yellow); }
@@ -822,7 +822,7 @@
         <div class="task-video">
           <video width="1080" height="1920" autoplay muted loop playsinline controls
           aria-labelledby="open-doors-heading"
-          src="landing_page_visuals/open_door.mp4"
+          src="landing_page_visuals/open_door.mp4"></video>
           </video>
         </div>
         <figcaption>
